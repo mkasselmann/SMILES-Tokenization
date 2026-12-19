@@ -6,16 +6,16 @@ import argparse
 # Parameter für Standard-Trie: (k, freq_thr)
 TRIE_GRID = [
     {"k": k, "freq_thr": f}
-    for k in [8]
-    for f in [4]
+    for k in [10, 15, 20, 25, 50, 100]
+    for f in [4, 10, 20, 50]
 ]
 
 # Parameter für TTG-Trie: (k, freq_thr, entropy_thr)
 TTG_GRID = [
     {"k": k, "freq_thr": f, "entropy_thr": e}
-    for k in [8]
-    for f in [4]
-    for e in [2.0]
+    for k in [10, 15, 20, 25, 50, 100]
+    for f in [4, 10, 20, 50]
+    for e in [1.0, 2.0, 3.0, 5.0]
 ]
 
 # Parameter für SPE: (num_symbols, min_frequency, augmentation)
