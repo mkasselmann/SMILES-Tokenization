@@ -6,8 +6,8 @@ import argparse
 # Parameter für Standard-Trie: (k, freq_thr)
 TRIE_GRID = [
     {"k": k, "freq_thr": f}
-    for k in [25, 50, 100, 500]
-    for f in [100, 500, 1000, 2000]
+    for k in [10, 25]
+    for f in [3000, 5000, 10000, 20000]
 ]
 
 # Parameter für TTG-Trie: (k, freq_thr, entropy_thr)
