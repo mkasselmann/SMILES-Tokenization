@@ -7,30 +7,30 @@ import argparse
 TRIE_GRID = [
     {"k": k, "freq_thr": f}
     for k in [10, 25]
-    for f in [3000, 5000, 10000, 20000]
+    for f in [100000]
 ]
 
 # Parameter für TTG-Trie: (k, freq_thr, entropy_thr)
 TTG_GRID = [
     {"k": k, "freq_thr": f, "entropy_thr": e}
-    for k in [10, 15, 20, 25]
-    for f in [4, 10, 20, 50]
-    for e in [1.0, 2.0, 3.0, 5.0]
+    for k in [10]
+    for f in [3000]
+    for e in [1.0, 3.0, 10.0, 20.0]
 ]
 
 # Parameter für SPE: (num_symbols, min_frequency, augmentation)
 SPE_GRID = [
     {"num_symbols": n, "min_frequency": m, "augmentation": a}
-    for n in [30000]
-    for m in [2000]
-    for a in [1]
+    for n in [1000, 10000, 100000]
+    for m in [100, 1000, 10000, 100000]
+    for a in [1, 5]
 ]
 
 # Parameter für APE: (max_vocab_size, min_freq_for_merge)
 APE_GRID = [
     {"max_vocab_size": v, "min_freq_for_merge": m}
-    for v in [8000]
-    for m in [800]
+    for v in [1000, 10000, 100000]
+    for m in [100, 1000, 10000, 100000]
 ]
 
 def run_command(cmd, dry_run=False):
