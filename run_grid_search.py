@@ -29,8 +29,8 @@ SPE_GRID = [
 # Parameter für APE: (max_vocab_size, min_freq_for_merge)
 APE_GRID = [
     {"max_vocab_size": v, "min_freq_for_merge": m}
-    for v in [1000, 10000, 100000]
-    for m in [100, 1000, 10000, 100000]
+    for v in [10000, 100000]
+    for m in [1000, 10000, 100000]
 ]
 
 def run_command(cmd, dry_run=False):
